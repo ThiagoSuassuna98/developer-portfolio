@@ -57,6 +57,10 @@ A document management platform under development, focused on document organizati
 
 **Organization:** [LUG Foundry](https://github.com/lugfoundry-hub)
 
+**Project Documentation:** [Explore the LugDocs technical overview](projects/lugdocs.md)
+
+**Documentação do projeto:** [Conheça a apresentação técnica do LugDocs](projects/lugdocs.md)
+
 ---
 
 ## 🎯 Areas of Interest

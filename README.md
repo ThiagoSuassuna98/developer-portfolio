@@ -1,4 +1,7 @@
+<div align="center">
+  
 # Thiago Suassuna
+
 ### Software Developer | Backend Engineering | Cybersecurity
 
 <p align="center">
